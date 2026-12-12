@@ -1,31 +1,46 @@
 public class Chesspieces {
-    private String color; // Color of the chess piece (e.g., "White", "Black")
-    private String name; // Name of the chess piece (e.g., "Pawn", "Rook", etc.)
+    private String color;
+    private ChessPieceType type;
+    private int row;
+    private int column;
 
-
-   
-    // Constructor to initialize the color and name of the chess piece
-    public Chesspieces(String color, String name) {
+    public Chesspieces(String color, ChessPieceType type, int row, int column) {
         this.color = color;
-        this.name = name;
+        this.type = type;
+        setPosition(row, column);
     }
 
-    
-    //getters and setters for color and name
     public String getColor() {
         return color;
     }
-    //setters for color and name
+
     public void setColor(String color) {
         this.color = color;
     }
-    //getters and setters for color and name
-    public String getName() {
-        return name;
+
+    public ChessPieceType getType() {
+        return type;
     }
-    //setters for color and name
-    public void setName(String name) {
-        this.name = name;
+
+    public void setType(ChessPieceType type) {
+        this.type = type;
+    }
+
+    public int getRow() {
+        return row;
+    }
+
+    public int getColumn() {
+        return column;
+    }
+
+    public void setPosition(int row, int column) {
+        if (row < 0 || row >= 8 || column < 0 || column >= 8) {
+            throw new IllegalArgumentException("Board position must be between 0 and 7");
+        }
+
+        this.row = row;
+        this.column = column;
     }
 
 }
