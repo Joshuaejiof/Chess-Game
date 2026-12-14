@@ -1,0 +1,85 @@
+public class chessrules {
+
+    public boolean isValidMove(
+        Chesspieces piece,
+        int targetrow,
+        int targetcolumn,
+        Chesspieces[][] board
+    ) {
+        switch (piece.getType()) {
+            case ChessPieceType.PAWN:
+                return isValidPawnMove(piece, targetrow, targetcolumn, board);
+        
+            case ChessPieceType.ROOK:
+                return isValidRookMove(piece, targetrow, targetcolumn, board);
+
+            case ChessPieceType.KNIGHT:
+                return isValidKnightMove(piece, targetrow, targetcolumn, board);
+
+            case ChessPieceType.BISHOP:
+                return isValidBishopMove(piece, targetrow, targetcolumn, board);
+
+            case ChessPieceType.QUEEN:
+                return isValidQueenMove(piece, targetrow, targetcolumn, board);
+
+            case ChessPieceType.KING:
+                return isValidKingMove(piece, targetrow, targetcolumn, board);
+
+        }
+        return false;
+    }
+
+    private boolean isValidPawnMove(
+        Chesspieces piece,
+        int targetrow,
+        int targetcolumn,
+        Chesspieces[][] board
+    ) {//Rules for movement will be put here!! Once i igure out what they are
+        throw new UnsupportedOperationException("Pawn movement logic not implemented");
+    }
+
+    private boolean isValidRookMove(
+        Chesspieces piece,
+        int targetrow,
+        int targetcolumn,
+        Chesspieces[][] board
+    ) {//Rules for movement will be put here!! Once i igure out what they are
+        throw new UnsupportedOperationException("Rook movement logic not implemented");
+    }
+
+    private boolean isValidKnightMove(
+        Chesspieces piece,
+        int targetrow,
+        int targetcolumn,
+        Chesspieces[][] board
+    ) {//Rules for movement will be put here!! Once i igure out what they are
+        throw new UnsupportedOperationException("Knight movement logic not implemented");
+    }
+
+    private boolean isValidBishopMove(
+        Chesspieces piece,
+        int targetrow,
+        int targetcolumn,
+        Chesspieces[][] board
+    ) {//Rules for movement will be put here!! Once i igure out what they are
+        throw new UnsupportedOperationException("Bishop movement logic not implemented");
+    }
+
+    private boolean isValidQueenMove(
+        Chesspieces piece,
+        int targetrow,
+        int targetcolumn,
+        Chesspieces[][] board
+    ) {//Rules for movement will be put here!! Once i igure out what they are
+        throw new UnsupportedOperationException("Queen movement logic not implemented");
+    }
+
+    private boolean isValidKingMove(
+        Chesspieces piece,
+        int targetrow,
+        int targetcolumn,
+        Chesspieces[][] board
+    ) {//Rules for movement will be put here!! Once i igure out what they are
+        throw new UnsupportedOperationException("King movement logic not implemented");
+    }
+}
