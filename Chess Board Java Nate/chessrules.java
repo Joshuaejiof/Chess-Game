@@ -4,7 +4,8 @@ public class chessrules {
         Chesspieces piece,
         int targetrow,
         int targetcolumn,
-        Chesspieces[][] board
+        Chesspieces bd=board[targetrow][targetcolumn]
+        
     ) {
         switch (piece.getType()) {
             case ChessPieceType.PAWN:
@@ -31,12 +32,30 @@ public class chessrules {
 
     private boolean isValidPawnMove(
         Chesspieces piece,
+        int currRow
+        int currCol
         int targetrow,
         int targetcolumn,
         Chesspieces[][] board
-    ) {//Rules for movement will be put here!! Once i igure out what they are
-        throw new UnsupportedOperationException("Pawn movement logic not implemented");
+    ) {if (bd=null && targetrow=currRow+1
+          && (targetcolumn = currCol-1 || targetcolumn = currCol+1))
+          return true;
+       else:
+            currRow++;
+                }
+    else:
+    return false;
+        
     }
+{      if (bd=null && targetrow=currRow+1
+          && (targetcolumn = currCol-1 || targetcolumn = currCol+1))
+          return false;
+        else :
+             targetrow--;
+}
+       return true;
+}
+    
 
     private boolean isValidRookMove(
         Chesspieces piece,
