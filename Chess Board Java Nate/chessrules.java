@@ -64,10 +64,10 @@ public class chessrules {
         int targetrow,
         int targetcolumn,
         Chesspieces[][] board
-    ) { if(currRow == targetrow)
+    ) { if ( bd== null )&&(currRow == targetrow)
            return true;
-        else if ( currCol == targetcolumn)
-            return true;
+        else if (bd ==null) && ( currCol == targetcolumn)
+            return bd
         else 
             return false;   
     }
@@ -77,8 +77,11 @@ public class chessrules {
         int targetrow,
         int targetcolumn,
         Chesspieces[][] board
-    ) {//Rules for movement will be put here!! Once i igure out what they are
-        throw new UnsupportedOperationException("Knight movement logic not implemented");
+    ) { if (bd == null) && ( targetrow == currRow+2 || targetrow ==currRow -2 ) {
+        if (bd == null) (targetColumn == currCol+1 || targetcolumn -1 )
+            return bd
+        else
+            return false;
     }
 
     private boolean isValidBishopMove(
