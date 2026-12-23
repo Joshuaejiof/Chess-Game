@@ -50,7 +50,7 @@ public class chessrules {
 {      if (bd=null && targetrow=currRow+1
           && (targetcolumn = currCol-1 || targetcolumn = currCol+1))
           return false;
-        else :
+        else 
              targetrow--;
 }
        return true;
@@ -59,11 +59,17 @@ public class chessrules {
 
     private boolean isValidRookMove(
         Chesspieces piece,
+         int currRow,
+        int currCol,
         int targetrow,
         int targetcolumn,
         Chesspieces[][] board
-    ) {//Rules for movement will be put here!! Once i igure out what they are
-        throw new UnsupportedOperationException("Rook movement logic not implemented");
+    ) { if(currRow == targetrow)
+           return true;
+        else if ( currCol == targetcolumn)
+            return true;
+        else 
+            return false;   
     }
 
     private boolean isValidKnightMove(
